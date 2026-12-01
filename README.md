@@ -368,6 +368,6 @@ Chatbot kemudian dapat mengambil informasi relevan dari basis pengetahuan terseb
 
 <br>
 
-**Made with ❤️ by Ramadhirra Azzahra Putri, S.T.**
+**Kelompok Mei Ayam**
 
 </div>
