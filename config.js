@@ -10,8 +10,8 @@ const BOT_CONFIG = {
     // ------------------------------------------------------------------------
     botName: "TRAVEL BOT",
     botSubtitle: "Powered by Google Gemini • Custom Knowledge Base",
-    botAvatar: "🤖",
-    userAvatar: "😍",
+    botAvatar: "🦸",
+    userAvatar: "👨‍✈️",
     welcomeHeading: "Hello! saya travel bot, apakah ada yang bisa saya bantu hari ini?",
     welcomeSubtext: "Pilih salah satu pertanyaan pembuka di bawah ini atau ketik pertanyaan Anda sendiri untuk memulai.",
 
@@ -55,7 +55,7 @@ const BOT_CONFIG = {
     // 3. ADVANCED GENERATION PARAMETERS
     // ------------------------------------------------------------------------
     generationConfig: {
-        temperature: 0.7,
+        temperature: 0.5,
         topP: 0.95,
         topK: 40,
         maxOutputTokens: 4096,
