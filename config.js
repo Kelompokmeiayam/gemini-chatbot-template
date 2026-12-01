@@ -55,7 +55,7 @@ const BOT_CONFIG = {
     // 3. ADVANCED GENERATION PARAMETERS
     // ------------------------------------------------------------------------
     generationConfig: {
-        temperature: 0.7,
+        temperature: 0.5,
         topP: 0.95,
         topK: 40,
         maxOutputTokens: 4096,
