@@ -22,7 +22,7 @@
 
 <br>
 
-**Created by kelompok Mei Ayam**
+**kelompok Mei Ayam**
 
 </div>
 
