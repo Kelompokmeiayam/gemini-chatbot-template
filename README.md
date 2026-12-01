@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🚀 Gemini AI Chatbot Starter
+# 🚀 Gemini AI Chatbot Travel Bot
 
 ### Serverless Proxy · Custom RAG · GitHub Pages
 
